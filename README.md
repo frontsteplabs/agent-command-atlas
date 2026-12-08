@@ -2,16 +2,16 @@
 
 **Stop guessing which AI coding-agent command to use.**
 
-[![Live reference](https://img.shields.io/badge/live-reference-visit_atlas-c8ff53?style=flat&labelColor=111318&color=354f00)](https://kishormorol.github.io/agent-command-atlas/)
+[![Live reference](https://img.shields.io/badge/live-reference-visit_atlas-c8ff53?style=flat&labelColor=111318&color=354f00)](https://frontsteplabs.github.io/agent-command-atlas/)
 [![HF Space](https://img.shields.io/badge/%F0%9F%A4%97%20Space-live%20demo-FFD21E?style=flat)](https://huggingface.co/spaces/kishormorol/agent-command-atlas)
-[![Release](https://img.shields.io/github/v/release/kishormorol/agent-command-atlas?style=flat&label=release)](https://github.com/kishormorol/agent-command-atlas/releases)
-[![GitHub stars](https://img.shields.io/github/stars/kishormorol/agent-command-atlas?style=flat&label=stars)](https://github.com/kishormorol/agent-command-atlas/stargazers)
-[![License](https://img.shields.io/github/license/kishormorol/agent-command-atlas?style=flat)](LICENSE)
+[![Release](https://img.shields.io/github/v/release/frontsteplabs/agent-command-atlas?style=flat&label=release)](https://github.com/frontsteplabs/agent-command-atlas/releases)
+[![GitHub stars](https://img.shields.io/github/stars/frontsteplabs/agent-command-atlas?style=flat&label=stars)](https://github.com/frontsteplabs/agent-command-atlas/stargazers)
+[![License](https://img.shields.io/github/license/frontsteplabs/agent-command-atlas?style=flat)](LICENSE)
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.22798637-1682D4?style=flat)](https://doi.org/10.5281/zenodo.22798637)
 
 One searchable, source-linked reference for the commands, flags, shortcuts, and control surfaces of six AI coding agents: **OpenAI Codex, Anthropic Claude Code, Google Gemini CLI, Cursor, GitHub Copilot CLI, and Meta Muse Code.**
 
-**[Open the live Atlas →](https://kishormorol.github.io/agent-command-atlas/)**
+**[Open the live Atlas →](https://frontsteplabs.github.io/agent-command-atlas/)**
 
 ![The Agent Command Atlas homepage, showing the search field, dataset totals, and the six ecosystem filters](site/screenshot.png)
 
@@ -25,10 +25,10 @@ Every vendor names the same idea differently. Search what you want to *do* and g
 
 | You want to… | Try it |
 | --- | --- |
-| Compact the context window | [`compact context`](https://kishormorol.github.io/agent-command-atlas/?q=compact%20context) → `/compact`, `/compress`, `/summarize` |
-| Resume an earlier session | [`resume old session`](https://kishormorol.github.io/agent-command-atlas/?q=resume%20old%20session) |
-| Compare MCP controls side by side | [Capability atlas](https://kishormorol.github.io/agent-command-atlas/compare/) |
-| See what each ecosystem covers | [Coverage dashboard](https://kishormorol.github.io/agent-command-atlas/coverage/) |
+| Compact the context window | [`compact context`](https://frontsteplabs.github.io/agent-command-atlas/?q=compact%20context) → `/compact`, `/compress`, `/summarize` |
+| Resume an earlier session | [`resume old session`](https://frontsteplabs.github.io/agent-command-atlas/?q=resume%20old%20session) |
+| Compare MCP controls side by side | [Capability atlas](https://frontsteplabs.github.io/agent-command-atlas/compare/) |
+| See what each ecosystem covers | [Coverage dashboard](https://frontsteplabs.github.io/agent-command-atlas/coverage/) |
 
 Every result links to an official source and shows syntax, examples, maturity, availability, and verification state.
 
